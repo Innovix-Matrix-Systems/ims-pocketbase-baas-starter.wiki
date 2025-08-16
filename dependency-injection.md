@@ -753,55 +753,6 @@ func TestMetricsProvider(t *testing.T) {
 }
 ```
 
-#### Testing Strategy Diagram
-
-```mermaid
-graph TB
-    subgraph "Testing Strategies"
-        MOCK[Mock Dependencies] --> UNIT[Unit Tests]
-        RESET[Singleton Reset] --> UNIT
-        INTERFACE[Interface Mocking] --> UNIT
-        
-        subgraph "Mock Examples"
-            MOCK_APP[Mock PocketBase App]
-            MOCK_METRICS[Mock Metrics Provider]
-            MOCK_CACHE[Mock Cache Service]
-        end
-        
-        subgraph "Reset Examples"
-            RESET_METRICS[metrics.Reset()]
-            RESET_CACHE[cache.Reset()]
-            RESET_LOGGER[logger.Reset()]
-        end
-        
-        MOCK --> MOCK_APP
-        MOCK --> MOCK_METRICS
-        MOCK --> MOCK_CACHE
-        
-        RESET --> RESET_METRICS
-        RESET --> RESET_CACHE
-        RESET --> RESET_LOGGER
-    end
-    
-    subgraph "Test Benefits"
-        ISOLATED[Isolated Testing]
-        CONTROLLED[Controlled Dependencies]
-        FAST[Fast Execution]
-        RELIABLE[Reliable Results]
-    end
-    
-    UNIT --> ISOLATED
-    UNIT --> CONTROLLED
-    UNIT --> FAST
-    UNIT --> RELIABLE
-    
-    style UNIT fill:#e8f5e8
-    style ISOLATED fill:#f3e5f5
-    style CONTROLLED fill:#f3e5f5
-    style FAST fill:#f3e5f5
-    style RELIABLE fill:#f3e5f5
-```
-
 ## Environment-Driven Configuration
 
 ### Configuration Loading (`pkg/common/env.go`)
