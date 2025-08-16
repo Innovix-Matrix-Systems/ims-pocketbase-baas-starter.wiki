@@ -39,6 +39,8 @@ Production-ready backend-as-a-service foundation built on PocketBase with enterp
 - **[Environment Configuration](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/blob/main/.env.example)** - Configuration options
 - **[Makefile Commands](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/blob/main/makefile)** - Available development commands
 
-## Contributing
-
-See our [Contributing Guide](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/blob/main/CONTRIBUTING.md) for details on how to contribute to this project's documentation.
+### 🤝 Community
+- [Issue Tracker](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/issues)
+- [Discussions](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/discussions)
+- [Contributing Guide](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/blob/main/CONTRIBUTING.md)
+- [License](https://github.com/Innovix-Matrix-Systems/ims-pocketbase-baas-starter/blob/main/LICENSE.md)
