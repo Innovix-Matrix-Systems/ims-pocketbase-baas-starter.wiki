@@ -793,43 +793,43 @@ flowchart LR
         ENV_WORKERS[JOB_MAX_WORKERS]
         ENV_OTEL[OTEL_EXPORTER_OTLP_ENDPOINT]
     end
-    
+
     subgraph "Configuration Loading"
-        LOAD_CONFIG[LoadConfig()]
-        PARSE_ENV[Parse Environment]
-        VALIDATE[Validate Config]
+        LOAD_CONFIG["LoadConfig()"]
+        PARSE_ENV["Parse Environment"]
+        VALIDATE["Validate Config"]
     end
-    
+
     subgraph "Factory Decisions"
-        FACTORY[NewProvider()]
-        PROM_FACTORY[NewPrometheusProvider()]
-        OTEL_FACTORY[NewOpenTelemetryProvider()]
-        NOOP_FACTORY[NewNoOpProvider()]
+        FACTORY["NewProvider()"]
+        PROM_FACTORY["NewPrometheusProvider()"]
+        OTEL_FACTORY["NewOpenTelemetryProvider()"]
+        NOOP_FACTORY["NewNoOpProvider()"]
     end
-    
+
     subgraph "Runtime Instances"
-        PROM_INST[Prometheus Instance]
-        OTEL_INST[OpenTelemetry Instance]
-        NOOP_INST[NoOp Instance]
+        PROM_INST["Prometheus Instance"]
+        OTEL_INST["OpenTelemetry Instance"]
+        NOOP_INST["NoOp Instance"]
     end
-    
+
     ENV_METRICS --> LOAD_CONFIG
     ENV_ENABLED --> LOAD_CONFIG
     ENV_WORKERS --> LOAD_CONFIG
     ENV_OTEL --> LOAD_CONFIG
-    
+
     LOAD_CONFIG --> PARSE_ENV
     PARSE_ENV --> VALIDATE
     VALIDATE --> FACTORY
-    
+
     FACTORY --> PROM_FACTORY
     FACTORY --> OTEL_FACTORY
     FACTORY --> NOOP_FACTORY
-    
+
     PROM_FACTORY --> PROM_INST
     OTEL_FACTORY --> OTEL_INST
     NOOP_FACTORY --> NOOP_INST
-    
+
     style LOAD_CONFIG fill:#fff3e0
     style FACTORY fill:#e8f5e8
     style PROM_INST fill:#e8f5e8
