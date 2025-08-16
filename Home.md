@@ -13,7 +13,7 @@ This documentation covers everything you need to build, deploy, and scale your a
 
 ## Getting Started (Essential)
 
-### [Project Structure Guide](project-tree.md)
+### [Project Structure Guide](project-tree)
 
 Comprehensive overview of the project structure and organization:
 
@@ -26,7 +26,7 @@ Comprehensive overview of the project structure and organization:
 - Production deployment considerations
 - Navigation tips and getting started guidance
 
-### [Environment Configuration Guide](environment-configuration.md)
+### [Environment Configuration Guide](environment-configuration)
 
 Comprehensive guide for configuring the application through environment variables:
 
@@ -36,7 +36,7 @@ Comprehensive guide for configuring the application through environment variable
 - Security best practices and validation
 - Troubleshooting common configuration issues
 
-### [Makefile Commands Guide](makefile-commands.md)
+### [Makefile Commands Guide](makefile-commands)
 
 Complete reference for all available development and production commands:
 
@@ -46,7 +46,7 @@ Complete reference for all available development and production commands:
 - Common workflows and usage examples
 - Tips and troubleshooting
 
-### [Database Migrations Guide](migrations.md)
+### [Database Migrations Guide](migrations)
 
 Complete guide for managing database schema changes and migrations:
 
@@ -58,7 +58,7 @@ Complete guide for managing database schema changes and migrations:
 
 ## Core Features
 
-### [Custom Routes Guide](custom-routes.md)
+### [Custom Routes Guide](custom-routes)
 
 Comprehensive guide for creating custom API routes and endpoints:
 
@@ -70,7 +70,7 @@ Comprehensive guide for creating custom API routes and endpoints:
 - Testing custom routes and error handling
 - Advanced routing patterns and best practices
 
-### [Event Hooks System Guide](hooks.md)
+### [Event Hooks System Guide](hooks)
 
 Complete guide for implementing and managing PocketBase event hooks:
 
@@ -82,7 +82,7 @@ Complete guide for implementing and managing PocketBase event hooks:
 - Error handling and testing strategies
 - Practical examples for audit logging, validation, and notifications
 
-### [Custom Middleware Setup Guide](middleware.md)
+### [Custom Middleware Setup Guide](middleware)
 
 Comprehensive guide for implementing and using authentication middleware:
 
@@ -93,7 +93,7 @@ Comprehensive guide for implementing and using authentication middleware:
 - Testing and troubleshooting middleware
 - Future extension possibilities
 
-### [Cron Jobs & Job Queue Guide](cron-jobs.md)
+### [Cron Jobs & Job Queue Guide](cron-jobs)
 
 Complete guide for background task processing and job queue management:
 
@@ -105,7 +105,7 @@ Complete guide for background task processing and job queue management:
 - Performance optimization and monitoring
 - Environment configuration and troubleshooting
 
-### [Custom Email System Guide](custom-emails.md)
+### [Custom Email System Guide](custom-emails)
 
 Complete guide for sending custom emails using the job queue system with template support:
 
@@ -119,7 +119,7 @@ Complete guide for sending custom emails using the job queue system with templat
 
 ## Performance & Monitoring
 
-### [Caching System Guide](caching.md)
+### [Caching System Guide](caching)
 
 Complete guide for using the built-in TTL caching system:
 
@@ -130,7 +130,7 @@ Complete guide for using the built-in TTL caching system:
 - Performance monitoring and debugging
 - Integration with existing application components
 
-### [Metrics Collection Guide](metrics.md)
+### [Metrics Collection Guide](metrics)
 
 Complete guide for collecting metrics and instrumenting your application:
 
@@ -141,7 +141,7 @@ Complete guide for collecting metrics and instrumenting your application:
 - Helper functions and common patterns
 - Accessing metrics through Prometheus and Grafana
 
-### [Centralized Logger System Guide](logger.md)
+### [Centralized Logger System Guide](logger)
 
 Complete guide for the unified logging system with singleton pattern:
 
@@ -154,7 +154,7 @@ Complete guide for the unified logging system with singleton pattern:
 
 ## Documentation & Development
 
-### [Swagger API Documentation Guide](swagger.md)
+### [Swagger API Documentation Guide](swagger)
 
 Comprehensive guide for the automatic API documentation system:
 
@@ -166,7 +166,7 @@ Comprehensive guide for the automatic API documentation system:
 - Postman/Insomnia integration and client SDK generation
 - Architecture overview and troubleshooting
 
-### [Local Metrics Setup Guide](local-metrics.md)
+### [Local Metrics Setup Guide](local-metrics)
 
 Complete guide for development environment with integrated metrics monitoring:
 
@@ -177,7 +177,7 @@ Complete guide for development environment with integrated metrics monitoring:
 - Troubleshooting metrics collection and visualization
 - Performance monitoring and optimization strategies
 
-### [Git Hooks Setup Guide](git-hooks.md)
+### [Git Hooks Setup Guide](git-hooks)
 
 Guide for setting up Git hooks for code quality and automation:
 
@@ -188,7 +188,7 @@ Guide for setting up Git hooks for code quality and automation:
 
 ## Advanced Topics
 
-### [Dependency Injection Guide](dependency-injection.md)
+### [Dependency Injection Guide](dependency-injection)
 
 Comprehensive guide for understanding dependency injection patterns used throughout the project:
 
