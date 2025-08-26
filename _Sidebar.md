@@ -15,7 +15,7 @@
 - [Custom Middleware](middleware) - Authentication and middleware
 - [Cron Jobs & Job Queue](cron-jobs) - Background task processing
 - [Custom Email System](custom-emails) - Email templates and sending
-- [Cli commands][cli-commands) - Command-line interface support for custom scripts and tasks
+- [CLI commands](cli-commands) - Command-line interface support for custom scripts and tasks
 
 ### 📊 Performance & Monitoring
 - [Caching System](caching) - TTL caching implementation
