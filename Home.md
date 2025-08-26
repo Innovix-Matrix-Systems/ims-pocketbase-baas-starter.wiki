@@ -16,7 +16,7 @@ Production-ready backend-as-a-service foundation built on PocketBase with enterp
 - [Custom Middleware Setup Guide](middleware)
 - [Cron Jobs & Job Queue Guide](cron-jobs)
 - [Custom Email System Guide](custom-emails)
-- [Cli commands](cli-commands) - Command-line interface support for custom scripts and tasks
+- [Cli commands](cli-commands)
 
 ## Performance & Monitoring
 
