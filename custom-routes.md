@@ -474,6 +474,7 @@ func registerApiDocRoutes(generator *apidoc.Generator) {
 After registering your routes, they will appear in:
 
 - **API Docs**: http://localhost:8090/api-docs
+- **Scalar**: http://localhost:8090/api-docs/scalar
 - **ReDoc**: http://localhost:8090/api-docs/redoc
 - **OpenAPI JSON**: http://localhost:8090/api-docs/openapi.json
 
@@ -709,5 +710,3 @@ func rateLimitMiddleware(next echo.HandlerFunc) echo.HandlerFunc {
     }
 }
 ```
-
-This guide provides a comprehensive foundation for creating, organizing, and documenting custom routes in your PocketBase application.
