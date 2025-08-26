@@ -25,7 +25,7 @@ Production-ready backend-as-a-service foundation built on PocketBase with enterp
 
 ## Documentation & Development
 
-- [Swagger API Documentation Guide](swagger)
+- [API Documentation Guide](apidoc)
 - [Local Metrics Setup Guide](local-metrics)
 - [Git Hooks Setup Guide](git-hooks)
 
