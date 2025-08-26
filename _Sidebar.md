@@ -22,7 +22,7 @@
 - [Centralized Logger](logger) - Logging system and configuration
 
 ### 🛠️ Documentation & Development
-- [Swagger API Documentation](swagger) - API documentation generation
+- [API Documentation](apidoc) - API documentation generation
 - [Local Metrics Setup](local-metrics) - Development monitoring setup
 - [Git Hooks Setup](git-hooks) - Code quality automation
 
