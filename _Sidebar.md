@@ -8,6 +8,7 @@
 - [Environment Configuration](environment-configuration) - Configuration setup
 - [Makefile Commands](makefile-commands) - Development commands
 - [Database Migrations](migrations) - Schema management
+- [Database Seeders](seeders) - CLI database seeder for dev
 
 ### ⚡ Core Features
 - [Custom Routes](custom-routes) - API endpoints and handlers
