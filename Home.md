@@ -8,6 +8,7 @@ Production-ready backend-as-a-service foundation built on PocketBase with enterp
 - [Environment Configuration Guide](environment-configuration)
 - [Makefile Commands Guide](makefile-commands)
 - [Database Migrations Guide](migrations)
+- [Database Seeder Guide](seeders)
 
 ## Core Features
 
